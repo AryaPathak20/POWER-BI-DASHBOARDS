@@ -31,37 +31,37 @@ The dashboards covered the following topics:
 
 ### HR Business Performance Dashboard
 
-![HR Business Performance Dashboard](dashboard/HR_Business_Performance.png)
+![HR Business Performance Dashboard](dashboard/HR_Business_Performance.png.png)
 
 ---
 
 ### Corporate Operational Performance Dashboard
 
-![Corporate Operational Performance Dashboard](dashboard/Corporate_Operational_Performance.png)
+![Corporate Operational Performance Dashboard](dashboard/Corporate_Operational_Performance.png.png)
 
 ---
 
 ### Customer Segmentation Dashboard
 
-![Customer Segmentation Dashboard](dashboard/Customer_Segmentation.png)
+![Customer Segmentation Dashboard](dashboard/Customer_Segmentation.png.png)
 
 ---
 
 ### Employee Performance Dashboard
 
-![Employee Performance Dashboard](dashboard/Employee_Performance.png)
+![Employee Performance Dashboard](dashboard/Employee_Performance.png.png)
 
 ---
 
 ### HR Analytics Dashboard
 
-![HR Analytics Dashboard](dashboard/HR_Analytics.png)
+![HR Analytics Dashboard](dashboard/HR_Analytics.png.png)
 
 ---
 
 ### Sales Trend Analysis Dashboard
 
-![Sales Trend Analysis Dashboard](dashboard/Sales_Trend_Analysis.png)
+![Sales Trend Analysis Dashboard](dashboard/Sales_Trend_Analysis.png.png)
 
 ---
 
